@@ -1,4 +1,4 @@
-🧟 Zombie Tower
+🧟 Zombie Tower 2.5D
 
 Zombie Tower is a 2.5D zombie game currently in early development.
 
