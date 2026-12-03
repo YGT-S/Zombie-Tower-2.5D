@@ -16,9 +16,9 @@ YGT-S
 
 🏢 My Team
 
-SwiftyBirdy_
-EkoByte
-Stark
+SwiftyBirdy_,
+EkoByte,
+Stark,
 Galactus899
 
 🤖 Development
